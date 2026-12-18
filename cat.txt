@@ -1,0 +1,29 @@
+Db Password
+RifkiRamadani121005
+
+Project URL
+https://cbovyvmjidvxqyjgoplk.supabase.co
+
+Publishable key (Anon Key)
+sb_publishable_92XuWUPOZZb0zC6oykoFyA_BDkiq0bq
+
+const s = document.createElement('script');
+s.src = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2';
+document.head.appendChild(s);
+
+setTimeout(async () => {
+  const client = window.supabase.createClient(
+    'https://cbovyvmjidvxqyjgoplk.supabase.co',
+    'sb_publishable_92XuWUPOZZb0zC6oykoFyA_BDkiq0bq'
+  );
+  const res = await client
+    .from('messages')
+    .insert([
+      {
+        name: 'Tes Mandiri',
+        email: 'tes@mail.com',
+        message: 'Tes koneksi Supabase!'
+      }
+    ]);
+  console.log('Hasil:', res);
+}, 2000);

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rifki Ramadani — Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome Icon -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    >
+</head>
+<body>
+
+    <!-- navigasi -->
+    <header class="navbar">
+        <div class="nav-inner">
+            <a href="#hero" class="logo">Rifki<span>.</span></a>
+            <ul class="nav-list">
+                <li class="nav-item">
+                    <a href="#hero">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact">Contact</a>
+                </li>
+            </ul>
+            <div class="nav-icons">
+                <button class="icon-btn" type="button" aria-label="Toggle dark mode">
+                    <i id="theme-icon" class="fa-solid fa-moon"></i>
+                </button>
+                <button class="menu-btn" type="button" aria-label="Toggle menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- content -->
+    <main class="container">
+        <section id="hero" class="hero">
+            <div class="hero-text">
+                <span class="badge">Available for projects</span>
+                <h1>Hi, I'm <span>Rifki Ramadani</span></h1>
+                <p>
+                    Welcome to my portfolio website! I am a passionate web developer with experience in creating responsive and user-friendly websites. Feel free to explore my work and get in touch!
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-image-wrap">
+                <img src="kyy.jpeg" alt="Profile Image"/>
+            </div>
+        </section>
+
+        <section id="skills" class="skills">
+            <div class="section-header">
+                <p class="section-eyebrow">Expertise</p>
+                <h2>My Skills</h2>
+            </div>
+            <div class="skills-list">
+                <div class="skill-card">
+                    <i class="fa-brands fa-html5"></i>
+                    <p>HTML</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-brands fa-css3-alt"></i>
+                    <p>CSS</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-brands fa-js"></i>
+                    <p>JavaScript</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-brands fa-react"></i>
+                    <p>React</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <div class="section-header">
+                <p class="section-eyebrow">Selected Work</p>
+                <h2>My Projects</h2>
+            </div>
+            <div class="project-list">
+                <article class="project-item">
+                    <span class="project-number">01</span>
+                    <h3 class="project-title">Portfolio Website</h3>
+                    <p class="project-description">Responsive personal portfolio with dark mode and live guestbook connected to Supabase.</p>
+                </article>
+                <article class="project-item">
+                    <span class="project-number">02</span>
+                    <h3 class="project-title">E-commerce Platform</h3>
+                    <p class="project-description">Modern online store interface with clean product catalog and streamlined checkout flow.</p>
+                </article>
+                <article class="project-item">
+                    <span class="project-number">03</span>
+                    <h3 class="project-title">Blogging Application</h3>
+                    <p class="project-description">Minimalist reading and publishing platform focused on typography and readability.</p>
+                </article>
+                <article class="project-item">
+                    <span class="project-number">04</span>
+                    <h3 class="project-title">Social Media Dashboard</h3>
+                    <p class="project-description">Analytics dashboard displaying engagement metrics and structured visual summaries.</p>
+                </article>
+                <article class="project-item">
+                    <span class="project-number">05</span>
+                    <h3 class="project-title">Task Management Tool</h3>
+                    <p class="project-description">Productivity web app to organize daily tasks, priorities, and project progress.</p>
+                </article>
+                <article class="project-item">
+                    <span class="project-number">06</span>
+                    <h3 class="project-title">Weather Forecast App</h3>
+                    <p class="project-description">Clean weather application presenting real-time conditions and daily forecasts.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="section-header contact-header">
+                <p class="section-eyebrow">Get In Touch</p>
+                <h2>Contact Me</h2>
+            </div>
+
+            <form id="contact-form" class="contact-form">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="email" id="email" placeholder="Your Email" required>
+                <input type="tel" id="phone" placeholder="Your Phone Number" required minlength="10" maxlength="13"/>
+                <textarea id="message" placeholder="Your Message" required rows="5"></textarea>
+                <button type="submit" id="submit-btn">Send Message</button>
+            </form>
+
+            <div class="guestbook-container">
+                <div class="guestbook-header">
+                    <h3>Recent Messages</h3>
+                    <span class="live-dot">Live</span>
+                </div>
+                <div id="message-list" class="message-list">
+                    <p class="loading-text">Loading messages...</p>
+                </div>
+            </div>
+
+            <div id="contact-alert" style="display: none;"></div>
+        </section>
+    </main>
+
+    <!-- footer -->
+    <footer>
+        <p>&copy; 2026 Rifki Ramadani. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="main.js"></script>
+</body>
+</html>

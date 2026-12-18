@@ -264,10 +264,10 @@ section {
   box-shadow: var(--shadow-md), 0 0 0 2px var(--primary-soft);
 }
 
-/* Skills Section */
+/* Skills Section (5 cards rapi) */
 .skills-list {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   gap: 20px;
 }
 
@@ -278,6 +278,11 @@ section {
   padding: 28px 20px;
   text-align: center;
   box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
   transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
@@ -290,7 +295,14 @@ section {
 .skill-card i {
   font-size: 34px;
   color: var(--primary);
-  margin-bottom: 12px;
+  line-height: 1;
+}
+
+.skill-card .vercel-icon {
+  width: 32px;
+  height: 32px;
+  color: var(--primary);
+  display: block;
 }
 
 .skill-card p {
@@ -519,7 +531,7 @@ footer {
 /* Responsive */
 @media (max-width: 900px) {
   .skills-list {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
   }
 
   .project-list {
@@ -571,6 +583,10 @@ footer {
 @media (max-width: 560px) {
   .skills-list,
   .project-list {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .skills-list .skill-card:last-child {
+    grid-column: 1 / -1;
   }
 }
